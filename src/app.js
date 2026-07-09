@@ -6,7 +6,7 @@
  */
 
 const { register, login } = require("./auth");
-
+// change on the fixingpass-length-again branch
 /**
  * Demo flow showing registration followed by login.
  * Replace or extend this for hands-on Git exercises.
